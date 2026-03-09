@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promo | AeroFit</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .page-header { padding: 150px 5% 50px; text-align: center; background: linear-gradient(to bottom, var(--surface), var(--bg-color)); }
+        .page-content { padding: 50px 5%; min-height: 50vh; }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">AERO<span>FIT</span></a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="catalog.html">Katalog</a></li>
+            <li><a href="promo.html" class="active">Promo</a></li>
+            <li><a href="faq.html">Bantuan</a></li>
+            <li><a href="tentang-kami.html">Tentang Kami</a></li>
+        </ul>
+        <div class="nav-icons">
+            <a href="login.html" class="login-btn">Login & Pesan</a>
+        </div>
+    </nav>
+
+    <!-- PROMO HERO -->
+    <div class="promo-hero">
+        <div class="promo-hero-content">
+            <h1>Promo Terkini</h1>
+            <p>Dapatkan penawaran terbaik dari AeroFit untuk menunjang performa olahragamu!</p>
+        </div>
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+    </div>
+
+    <div class="page-content promo-page">
+        <!-- FLASH SALE COUNTDOWN -->
+        <section class="flash-sale-section">
+            <div class="flash-sale-header">
+                <h2>⚡ Flash Sale Berakhir Dalam</h2>
+            </div>
+            <div class="countdown-wrapper">
+                <div class="countdown-box">
+                    <span id="days">00</span>
+                    <small>Hari</small>
+                </div>
+                <div class="countdown-box">
+                    <span id="hours">00</span>
+                    <small>Jam</small>
+                </div>
+                <div class="countdown-box">
+                    <span id="minutes">00</span>
+                    <small>Menit</small>
+                </div>
+                <div class="countdown-box">
+                    <span id="seconds">00</span>
+                    <small>Detik</small>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROMO CARDS -->
+        <section class="promo-list">
+            <div class="promo-card">
+                <div class="promo-badge">Diskon 20%</div>
+                <div class="promo-content-wrapper">
+                    <h3>Diskon Member Baru</h3>
+                    <p>Daftar sekarang dan dapatkan diskon 20% untuk pembelian pertamamu!</p>
+                    <div class="promo-code">Gunakan Kode: <strong>WELCOME20</strong></div>
+                    <a href="login.html" class="promo-action-btn">Daftar Sekarang</a>
+                </div>
+            </div>
+
+            <div class="promo-card">
+                <div class="promo-badge cashback">Cashback 50K</div>
+                <div class="promo-content-wrapper">
+                    <h3>Cashback Khusus Sepatu Lari</h3>
+                    <p>Dapatkan Cashback Rp 50.000 untuk setiap pembelian Running Shoes AeroBoost.</p>
+                    <div class="promo-code">Gunakan Kode: <strong>LARI50K</strong></div>
+                    <a href="catalog.html?category=Pria" class="promo-action-btn">Beli Sepatu</a>
+                </div>
+            </div>
+
+            <div class="promo-card">
+                <div class="promo-badge freeship">Gratis Ongkir</div>
+                <div class="promo-content-wrapper">
+                    <h3>Pengiriman Gratis ke Seluruh Indonesia</h3>
+                    <p>Belanja minimal Rp 300.000 dan dapatkan gratis ongkos kirim ke seluruh kota di Indonesia.</p>
+                    <div class="promo-code">Otomatis saat checkout</div>
+                    <a href="catalog.html" class="promo-action-btn">Mulai Belanja</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SYARAT DAN KETENTUAN ACCORDION -->
+        <section class="promo-tnc mt-5">
+            <h2 class="text-center mb-4">Syarat & Ketentuan Umum</h2>
+            <div class="faq-container" style="max-width: 800px; margin: auto;">
+                 <div class="accordion-item">
+                    <div class="accordion-header">
+                        <h3>1. Apakah promo dapat digabungkan?</h3>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Tidak, setiap kode promo hanya dapat digunakan satu kali per transaksi dan tidak dapat digabungkan dengan kode promo lainnya kecuali disebutkan secara spesifik.</p>
+                    </div>
+                 </div>
+                 <div class="accordion-item">
+                    <div class="accordion-header">
+                        <h3>2. Berapa minimum pembelian untuk gratis ongkir?</h3>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Pengiriman gratis berlaku untuk pesanan dengan minimum total belanja setelah diskon (jika ada) sebesar Rp 300.000.</p>
+                    </div>
+                 </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer-bottom" style="text-align: center; padding: 20px;">
+            <p>&copy; 2026 AeroFit Indonesia. Semua Hak Dilindungi.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

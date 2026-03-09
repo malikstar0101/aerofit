@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog | AeroFit</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">AERO<span>FIT</span></a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="catalog.html" class="active">Katalog</a></li>
+            <li><a href="promo.html">Promo</a></li>
+            <li><a href="faq.html">Bantuan</a></li>
+            <li><a href="tentang-kami.html">Tentang Kami</a></li>
+        </ul>
+        <div class="nav-icons">
+            <div class="search-box">
+                <input type="text" placeholder="Cari produk..." id="searchInput">
+                <i class="fas fa-search"></i>
+            </div>
+            <a href="login.html" class="login-btn">Login & Pesan</a>
+        </div>
+    </nav>
+
+    <section class="catalog-header">
+        <h1>Katalog Produk</h1>
+        <p>Temukan gear olahraga terbaik untuk memaksimalkan potensimu.</p>
+        
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">Semua</button>
+            <button class="filter-btn" data-filter="pria">Pria</button>
+            <button class="filter-btn" data-filter="wanita">Wanita</button>
+            <button class="filter-btn" data-filter="aksesoris">Aksesoris</button>
+        </div>
+    </section>
+
+    <section class="catalog-content">
+        <div class="product-grid" id="catalogGrid">
+            <!-- Produk 1 -->
+            <div class="product-card" data-category="pria">
+                <div class="badge">Hot</div>
+                <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Hoodie Lari">
+                <div class="product-info">
+                    <h3>AeroFit Sprint Hoodie</h3>
+                    <p class="category">Pria</p>
+                    <p class="price">Rp 450.000</p>
+                    <a href="product.html?id=1" class="buy-btn">Lihat Detail</a>
+                </div>
+            </div>
+            <!-- Produk 2 -->
+            <div class="product-card" data-category="wanita">
+                <img src="https://vshredthreads.com/cdn/shop/products/w_flex_legging_Lblue_2_web_1800x1800.jpg?v=1700859581" alt="Legging">
+                <div class="product-info">
+                    <h3>Flex Pro Leggings</h3>
+                    <p class="category">Wanita</p>
+                    <p class="price">Rp 320.000</p>
+                    <a href="product.html?id=2" class="buy-btn">Lihat Detail</a>
+                </div>
+            </div>
+            <!-- Produk 3 -->
+            <div class="product-card" data-category="pria">
+                <div class="badge new">New</div>
+                <img src="https://www.truerevo.com/cdn/shop/files/2_b0dbce06-6fae-40f3-bfdf-47efb2868a30.jpg?v=1686741978&width=1200" alt="Kaos Keringat">
+                <div class="product-info">
+                    <h3>DryTech T-Shirt Men</h3>
+                    <p class="category">Pria</p>
+                    <p class="price">Rp 210.000</p>
+                    <a href="product.html?id=3" class="buy-btn">Lihat Detail</a>
+                </div>
+            </div>
+            <!-- Produk 4 -->
+            <div class="product-card" data-category="aksesoris">
+                <img src="https://www.qualitylogoproducts.com/custom-bags/super-weekender-duffel-bag-hq-256488.jpg" alt="Tas Olahraga">
+                <div class="product-info">
+                    <h3>Gym Duffle Bag Pro</h3>
+                    <p class="category">Aksesoris</p>
+                    <p class="price">Rp 550.000</p>
+                    <a href="product.html?id=4" class="buy-btn">Lihat Detail</a>
+                </div>
+            </div>
+            <!-- Produk 5 -->
+            <div class="product-card" data-category="wanita">
+                <img src="https://i5.walmartimages.com/asr/b3cb4caa-a7c7-4ac2-bf90-5c8ffe2dfe54.201df8be7854972f868421e1ec865ef2.jpeg" alt="Sports Bra">
+                <div class="product-info">
+                    <h3>PowerFit Sports Bra</h3>
+                    <p class="category">Wanita</p>
+                    <p class="price">Rp 280.000</p>
+                    <a href="product.html?id=5" class="buy-btn">Lihat Detail</a>
+                </div>
+            </div>
+            <!-- Produk 6 -->
+            <div class="product-card" data-category="pria">
+                <img src="https://m.media-amazon.com/images/I/71v-oDAbOQL._AC_UL960_QL65_.jpg" alt="Celana Jogger">
+                <div class="product-info">
+                    <h3>Urban Jogger Pants</h3>
+                    <p class="category">Pria</p>
+                    <p class="price">Rp 380.000</p>
+                    <a href="product.html?id=6" class="buy-btn">Lihat Detail</a>
+                </div>
+            </div>
+            <!-- Produk 7 (Baru) -->
+            <div class="product-card" data-category="wanita">
+                <div class="badge new">New</div>
+                <img src="https://down-id.img.susercontent.com/file/id-11134207-7rasd-m1ds8gbjs3ku79" alt="Jaket Parasut Wanita">
+                <div class="product-info">
+                    <h3>Windbreaker V-Light</h3>
+                    <p class="category">Wanita</p>
+                    <p class="price">Rp 420.000</p>
+                    <a href="product.html?id=7" class="buy-btn">Lihat Detail</a>
+                </div>
+            </div>
+            <!-- Produk 8 (Baru) -->
+            <div class="product-card" data-category="pria">
+                <img src="https://media.istockphoto.com/id/1249496770/photo/running-shoes.jpg?b=1&s=170667a&w=0&k=20&c=xKzV4mPrvaeWWVMR8CCTMXTGCz431pydZvlMn0WxOyw=" alt="Sepatu Lari">
+                <div class="product-info">
+                    <h3>AeroBoost Running Shoes</h3>
+                    <p class="category">Pria</p>
+                    <p class="price">Rp 850.000</p>
+                    <a href="product.html?id=8" class="buy-btn">Lihat Detail</a>
+                </div>
+            </div>
+            <!-- Produk 9 (Baru) -->
+            <div class="product-card" data-category="aksesoris">
+                <img src="https://th.bing.com/th/id/OIP.lDSmvct83h9gZPm94IEEyQHaFj?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Botol Minum">
+                <div class="product-info">
+                    <h3>HydroFlask Sport 1L</h3>
+                    <p class="category">Aksesoris</p>
+                    <p class="price">Rp 150.000</p>
+                    <a href="product.html?id=9" class="buy-btn">Lihat Detail</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col brand-col">
+                <div class="footer-logo">AERO<span>FIT</span></div>
+                <p>Destinasi utama perlengkapan olahraga berkualitas premium untuk menemani setiap aktivitas fisikmu.</p>
+                <div class="social-links">
+                    <a href="https://instagram.com/aerofit_official" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                    <a href="https://facebook.com/aerofit_official" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://twitter.com/aerofit_id" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
+                    <a href="https://tiktok.com/@aerofit_official" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Tautan Cepat</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="catalog.html">Katalog</a></li>
+                    <li><a href="tentang-kami.html">Tentang Kami</a></li>
+                    <li><a href="promo.html">Promo</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Bantuan</h3>
+                <ul>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="cara-pemesanan.html">Cara Pemesanan</a></li>
+                    <li><a href="kebijakan-pengembalian.html">Kebijakan Pengembalian</a></li>
+                    <li><a href="lacak-pesanan.html">Lacak Pesanan</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Hubungi Kami</h3>
+                <ul class="contact-info">
+                    <li><i class="fas fa-map-marker-alt"></i> Jl. Jend. Sudirman No. 123, Jakarta</li>
+                    <li><i class="fas fa-phone-alt"></i> +62 812 3456 7890</li>
+                    <li><i class="fas fa-envelope"></i> info@aerofit.co.id</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="payment-methods">
+                <i class="fab fa-cc-visa"></i>
+                <i class="fab fa-cc-mastercard"></i>
+                <i class="fab fa-cc-paypal"></i>
+                <i class="fas fa-money-bill-wave"></i>
+            </div>
+            <p>&copy; 2026 AeroFit Indonesia. Semua Hak Dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

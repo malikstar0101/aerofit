@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Produk | AeroFit</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">AERO<span>FIT</span></a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="catalog.html">Katalog</a></li>
+            <li><a href="promo.html">Promo</a></li>
+            <li><a href="faq.html">Bantuan</a></li>
+            <li><a href="tentang-kami.html">Tentang Kami</a></li>
+        </ul>
+        <div class="nav-icons">
+            <div class="search-box">
+                <input type="text" placeholder="Cari produk..." id="searchInput">
+                <i class="fas fa-search"></i>
+            </div>
+            <a href="wishlist.html" class="wishlist-icon" title="Favorit">
+                <i class="far fa-heart"></i>
+                <span class="wishlist-count" id="wishlistCountNav">0</span>
+            </a>
+            <a href="login.html" class="login-btn">Login & Pesan</a>
+        </div>
+    </nav>
+
+    <div class="product-detail-container">
+        <div class="breadcrumb" id="productBreadcrumbContainer">
+            <span id="productCategory"><a href="catalog.html">Katalog</a> &gt; Pria</span> &gt; <span id="productBreadcrumb">AeroFit Sprint Hoodie</span>
+        </div>
+        
+        <div class="product-detail-main">
+            <div class="product-gallery">
+                <img id="mainImage" src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Hoodie Lari">
+                <div class="thumbnail-list">
+                    <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Thumb 1" class="active" onclick="changeImage(this)">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Thumb 2" onclick="changeImage(this)">
+                </div>
+            </div>
+            
+            <div class="product-info-detail">
+                <div class="badge">Hot Edition</div>
+                <h1 id="productTitle">AeroFit Sprint Hoodie</h1>
+                <div class="rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                    <span id="reviewCount">(128 Ulasan)</span>
+                </div>
+                <h2 class="price" id="productPrice">Rp 450.000</h2>
+                
+                <p class="description" id="productDesc">
+                    Didesain khusus untuk para pelari urban. Hoodie ini menggunakan bahan ringan, breathable, dan mampu menyerap keringat dengan baik. Cocok untuk lari pagi, malam, atau pemanasan sebelum nge-gym.
+                </p>
+                
+                <div class="selector-group">
+                    <h3>Pilih Warna:</h3>
+                    <div class="color-options">
+                        <!-- Color options will be generated dynamically by JavaScript -->
+                    </div>
+                </div>
+                
+                <div class="selector-group">
+                    <div class="size-header">
+                        <h3>Pilih Ukuran:</h3>
+                        <a href="javascript:void(0)" onclick="openSizeGuideModal()" class="size-guide"><i class="fas fa-ruler"></i> Panduan Ukuran</a>
+                    </div>
+                    <div class="size-options">
+                        <button class="size-btn" onclick="selectSize(this)">S</button>
+                        <button class="size-btn active" onclick="selectSize(this)">M</button>
+                        <button class="size-btn" onclick="selectSize(this)">L</button>
+                        <button class="size-btn" onclick="selectSize(this)">XL</button>
+                    </div>
+                </div>
+                
+                <div class="action-buttons">
+                    <a href="login.html" class="btn btn-primary"><i class="fas fa-shopping-cart"></i> Beli Sekarang</a>
+                    <button class="btn btn-outline" id="wishlistBtn" onclick="toggleWishlist()"><i class="far fa-heart"></i></button>
+                </div>
+                
+                <div class="product-perks">
+                    <div class="perk"><i class="fas fa-truck"></i> Pengiriman Gratis untuk pesanan di atas Rp 300rb</div>
+                    <div class="perk"><i class="fas fa-undo"></i> 7 Hari garansi pengembalian</div>
+                    <div class="perk"><i class="fas fa-shield-alt"></i> Produk 100% Original</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col brand-col">
+                <div class="footer-logo">AERO<span>FIT</span></div>
+                <p>Destinasi utama perlengkapan olahraga berkualitas premium untuk menemani setiap aktivitas fisikmu.</p>
+                <div class="social-links">
+                    <a href="https://instagram.com/aerofit_official" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                    <a href="https://facebook.com/aerofit_official" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://twitter.com/aerofit_id" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
+                    <a href="https://tiktok.com/@aerofit_official" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Tautan Cepat</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="catalog.html">Katalog</a></li>
+                    <li><a href="tentang-kami.html">Tentang Kami</a></li>
+                    <li><a href="promo.html">Promo</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Bantuan</h3>
+                <ul>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="cara-pemesanan.html">Cara Pemesanan</a></li>
+                    <li><a href="kebijakan-pengembalian.html">Kebijakan Pengembalian</a></li>
+                    <li><a href="lacak-pesanan.html">Lacak Pesanan</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Hubungi Kami</h3>
+                <ul class="contact-info">
+                    <li><i class="fas fa-map-marker-alt"></i> Jl. Jend. Sudirman No. 123, Jakarta</li>
+                    <li><i class="fas fa-phone-alt"></i> +62 812 3456 7890</li>
+                    <li><i class="fas fa-envelope"></i> info@aerofit.co.id</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="payment-methods">
+                <i class="fab fa-cc-visa"></i>
+                <i class="fab fa-cc-mastercard"></i>
+                <i class="fab fa-cc-paypal"></i>
+                <i class="fas fa-money-bill-wave"></i>
+            </div>
+            <p>&copy; 2026 AeroFit Indonesia. Semua Hak Dilindungi.</p>
+        </div>
+    </footer>
+
+    <!-- Size Guide Modal -->
+    <div id="sizeGuideModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeSizeGuideModal()">&times;</span>
+            <h2>Panduan Ukuran (Size Guide)</h2>
+            <p>Pilih ukuran yang paling sesuai dengan tubuh Anda berdasarkan tabel di bawah ini.</p>
+            <table class="size-table">
+                <thead>
+                    <tr>
+                        <th>Ukuran</th>
+                        <th>Lebar Dada (cm)</th>
+                        <th>Panjang (cm)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>S</td><td>48</td><td>68</td></tr>
+                    <tr><td>M</td><td>50</td><td>70</td></tr>
+                    <tr><td>L</td><td>52</td><td>72</td></tr>
+                    <tr><td>XL</td><td>54</td><td>74</td></tr>
+                </tbody>
+            </table>
+            <button class="btn btn-primary" style="margin-top: 20px; width: 100%;" onclick="closeSizeGuideModal()">Mengerti</button>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toastNotification" class="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">Berhasil ditambahkan ke favorit!</span>
+        <a href="wishlist.html" class="toast-link">Lihat Favorit</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
